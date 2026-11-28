@@ -33,10 +33,15 @@ test('Aesop Richmond Centre has one canonical route and relevant entry points', 
     assert(read(file).includes(`href="${route}"`), `${file}: link the canonical case study`);
   }
   const home = read('index.html');
-  const homeCommercial = home.slice(home.indexOf('class="commercial-projects"'), home.indexOf('id="featured"'));
+  const signatureStart = home.indexOf('id="signature-commercial-projects"');
+  const servicesStart = home.indexOf('id="services"');
+  assert(signatureStart > home.indexOf('id="client-reputation"') && signatureStart < servicesStart);
+  const homeCommercial = home.slice(signatureStart, servicesStart);
+  assert(homeCommercial.includes('Photographed prior to final retail fit-out.'));
+  assert.match(homeCommercial, /data-estimate-type="commercial"/);
   const portfolio = read('projects.html');
   const portfolioCommercial = portfolio.slice(portfolio.indexOf('class="commercial-work-grid"'), portfolio.indexOf('id="work-title"'));
-  for (const [section,card] of [[homeCommercial, /<article class="commercial-project /g], [portfolioCommercial, /<a class="work-link"/g]]) {
+  for (const [section,card] of [[homeCommercial, /<article class="signature-project /g], [portfolioCommercial, /<a class="work-link"/g]]) {
     assert.equal((section.match(card) || []).length, 2, 'same card treatment for both commercial projects');
     assert(section.includes('href="/holt-renfrew-limewash-vancouver.html"') && section.includes(`href="${route}"`));
   }
