@@ -135,6 +135,54 @@
       color:var(--muted);
     }
 
+    .finish-choices{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:18px;
+      margin:24px 0;
+    }
+
+    .finish-choices > div{
+      border:1px solid var(--line);
+      padding:22px;
+    }
+
+    .finish-choices dt{
+      color:var(--gold-light);
+      font-weight:600;
+      margin-bottom:8px;
+    }
+
+    .finish-choices dd{margin:0;color:var(--muted)}
+    .finish-proof figure{
+      margin:0;
+      border:1px solid var(--line);
+    }
+
+    .finish-proof img{
+      display:block;
+      width:100%;
+      height:auto;
+      aspect-ratio:4 / 3;
+      object-fit:cover;
+    }
+
+    .finish-proof figcaption{
+      padding:16px 18px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .finish-proof figcaption a{display:block;margin-bottom:8px}
+    .finish-guide-entry{margin:14px 0 0}
+    .finish-guide-entry a,
+    #finish-guide a:not(.btn){text-decoration:underline;text-underline-offset:.2em}
+    #finish-guide{scroll-margin-top:9rem}
+
+    @media(max-width:640px){
+      .finish-choices{grid-template-columns:1fr}
+    }
+
     .section li{
       margin-bottom:8px;
     }
@@ -243,6 +291,7 @@
         Custom Venetian plaster in Vancouver for feature walls, fireplace walls, entryways, and luxury interiors across Vancouver and the Lower Mainland.
       </p>
       <a class="btn" href="/#estimate-photo" data-track="send_photo">Send a Project Photo</a>
+      <p class="finish-guide-entry"><a href="#finish-guide">Compare finish options</a></p>
     </div>
   </section>
 
@@ -278,6 +327,34 @@
   <figcaption><strong>West Vancouver</strong>Dark tile transformed into a light Marmorino fireplace surface. See the original and completed fireplace in the case study.<a href="/west-vancouver-fireplace-transformation.html">View the project and preparation →</a></figcaption>
 </figure>
 </div>
+    </section>
+
+    <section class="section" id="finish-guide" aria-labelledby="finish-guide-title">
+      <h2 id="finish-guide-title">Choose a Venetian Plaster Finish</h2>
+      <p>Start with the sheen and surface movement you want. Look at a custom sample in the room in daylight and under the lights you use at night. The same finish can read differently as the light changes across the wall.</p>
+      <dl class="finish-choices">
+        <div>
+          <dt>Soft, low-sheen Marmorino</dt>
+          <dd>Ask to see a softer sample if you want subtle mineral texture across a fireplace surround or feature wall. A low sheen lets you read the movement without a strong reflection.</dd>
+        </div>
+        <div>
+          <dt>Polished Venetian plaster</dt>
+          <dd>Ask to compare a more reflective sample if you want sharper highlights and more visible tonal movement. Review the existing wall first, since a high sheen can make surface irregularities more noticeable.</dd>
+        </div>
+      </dl>
+      <div class="finish-choices finish-proof">
+        <figure>
+          <img src="/.netlify/images?url=/images/projects/west-vancouver-fireplace/stile-di-leo-west-vancouver-marmorino-fireplace-after-detail-01.jpg&amp;w=480&amp;fm=webp&amp;q=85" alt="Directional light across the plaster surface of the West Vancouver fireplace" width="480" height="360" decoding="async" loading="lazy">
+          <figcaption><a href="/west-vancouver-fireplace-transformation.html">West Vancouver fireplace</a>See the material close up and how the finish reads across the surround.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/projects/aesop-richmond-centre/texture-480.webp" alt="A close view of the plaster finish applied to a wall at Aesop Richmond Centre" width="480" height="360" decoding="async" loading="lazy">
+          <figcaption><a href="/aesop-richmond-centre.html">Aesop Richmond Centre</a>See the Marmo Antico wall finish from Stile’s specialist plaster work, photographed before the final fit-out.</figcaption>
+        </figure>
+      </div>
+      <p>For an initial review, send a photo of the existing surface, the project city, approximate dimensions and your preferred sheen. If you have a reference photo, describe what you like about its colour or texture. An estimate depends on the surface condition and preparation.</p>
+      <p><a href="/#estimate-photo" data-track="send_photo">Send a photo for finish advice</a> or <a href="/#estimate-commercial" data-track="estimate" data-estimate-type="commercial">discuss a commercial finish</a>.</p>
+      <p>Explore <a href="/marmorino-vancouver.html">Marmorino finishes</a> or <a href="/venetian-plaster-vs-microcement-vancouver.html">compare Venetian plaster and microcement</a>. Our <a href="/microcement-vancouver.html">microcement service</a> is available for selected dry interior applications after a surface review.</p>
     </section>
 
     <section class="section" aria-labelledby="plaster-project-scope">
@@ -354,16 +431,6 @@
       </p>
       <p>
         If long-term wear and finish performance are part of the decision, review <a href="/venetian-plaster-durability-vancouver.html">Venetian Plaster Durability Vancouver</a>. If day-to-day care is the bigger question, visit <a href="/venetian-plaster-maintenance-vancouver.html">Venetian Plaster Maintenance Vancouver</a>.
-      </p>
-    </div>
-
-    <div class="section">
-      <h2>Choosing a Finish</h2>
-      <p>
-        Choose the finish around the wall's condition, exposure and desired texture. Our <a href="/microcement-vancouver.html">microcement service</a> is limited to selected dry interior applications after review.
-      </p>
-      <p>
-        For a more material-specific mineral plaster direction, see <a href="/marmorino-vancouver.html">Marmorino Vancouver</a>. If you are weighing both finish systems directly, read <a href="/venetian-plaster-vs-microcement-vancouver.html">Venetian Plaster vs Microcement Vancouver</a>.
       </p>
     </div>
 
