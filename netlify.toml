@@ -1,7 +1,8 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
 [build]
-  publish = "."
+  command = "node scripts/build-public-site.cjs"
+  publish = "_site"
 
 # Preserve .html canonical links in deployed HTML.
 [build.processing.html]
