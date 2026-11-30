@@ -1,3 +1,14 @@
 .DS_Store
 .netlify/
 node_modules/
+/_site/
+/.public-build-*/
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.backup
+*.p12
+*.pem
