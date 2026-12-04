@@ -205,6 +205,7 @@ robots.txt
 scripts/analytics.js
 scripts/finish-advisor.js
 scripts/home-estimate.js
+scripts/hood-comparison.js
 scripts/home-navigation.js
 scripts/leo-interaction.js
 scripts/measurement-bootstrap.js

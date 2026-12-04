@@ -16,6 +16,7 @@
   <meta property="og:image:alt" content="Custom plaster range hood completed by Stile di Leo in White Rock BC">
   <script src="/scripts/measurement-bootstrap.js"></script>
   <script src="/scripts/analytics.js" defer></script>
+  <script src="/scripts/hood-comparison.js" defer></script>
   <link rel="icon" type="image/png" href="/images/favicon.png">
   <link rel="apple-touch-icon" href="/images/favicon.png">
   <link rel="preload" as="image" href="/.netlify/images?url=/images/projects/white-rock-range-hood/stile-di-leo-white-rock-plaster-range-hood-after-hero-01.jpg&amp;w=1200&amp;fm=webp&amp;q=85" fetchpriority="high" imagesrcset="/.netlify/images?url=/images/projects/white-rock-range-hood/stile-di-leo-white-rock-plaster-range-hood-after-hero-01.jpg&amp;w=480&amp;fm=webp&amp;q=85 480w, /.netlify/images?url=/images/projects/white-rock-range-hood/stile-di-leo-white-rock-plaster-range-hood-after-hero-01.jpg&amp;w=800&amp;fm=webp&amp;q=85 800w, /.netlify/images?url=/images/projects/white-rock-range-hood/stile-di-leo-white-rock-plaster-range-hood-after-hero-01.jpg&amp;w=1200&amp;fm=webp&amp;q=85 1200w, /.netlify/images?url=/images/projects/white-rock-range-hood/stile-di-leo-white-rock-plaster-range-hood-after-hero-01.jpg&amp;w=1284&amp;fm=webp&amp;q=85 1284w" imagesizes="(max-width: 900px) calc(100vw - 40px), 600px">
@@ -181,6 +182,23 @@
     .hood-comparison-detail{display:grid;grid-template-columns:minmax(0,300px) 1fr;align-items:center;gap:24px;margin-top:18px}
     .hood-comparison-detail img{aspect-ratio:4/3;object-fit:cover;object-position:50% 70%}
     @media(max-width:640px){.hood-comparison-grid,.hood-comparison-detail{grid-template-columns:1fr}.hood-comparison-detail{gap:8px}}
+    .hood-compare-slider{display:none}
+    .hood-comparison[data-slider-ready] .hood-comparison-grid{position:relative;display:block;max-width:760px;aspect-ratio:3/4;border:1px solid var(--line);border-radius:18px;overflow:hidden;isolation:isolate}
+    .hood-comparison[data-slider-ready] .hood-comparison-grid figure{position:absolute;inset:0;overflow:hidden;border:0;border-radius:0}
+    .hood-comparison[data-slider-ready] .hood-comparison-grid figure:first-child{z-index:1;clip-path:inset(0 calc(100% - var(--hood-split,50%)) 0 0)}
+    .hood-comparison[data-slider-ready] .hood-comparison-grid img{position:absolute;max-width:none}
+    .hood-comparison[data-slider-ready] .hood-comparison-grid figure:first-child img{width:172.414%;left:-17.24%;top:-28%}
+    .hood-comparison[data-slider-ready] .hood-comparison-grid figure:nth-child(2) img{width:114.943%;left:-13.79%;top:0}
+    .hood-comparison[data-slider-ready] .hood-comparison-grid figcaption{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    .hood-comparison[data-slider-ready] .hood-compare-slider{position:absolute;inset:0;z-index:2;display:block}
+    .hood-compare-label{position:absolute;top:12px;padding:4px 12px;border-radius:999px;background:#17130f;color:#f0ebe4;font-size:12px;font-weight:600;pointer-events:none}
+    .hood-compare-label.before{left:12px}.hood-compare-label.after{right:12px}
+    .hood-compare-divider{position:absolute;top:0;bottom:0;left:var(--hood-split,50%);width:2px;background:#fff;transform:translateX(-50%);pointer-events:none}
+    .hood-compare-handle{position:absolute;top:50%;left:50%;display:grid;place-items:center;width:44px;height:44px;border:2px solid #fff;border-radius:50%;background:#17130f;color:#fff;line-height:1;font-size:21px;transform:translate(-50%,-50%)}
+    .hood-compare-input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+    .hood-compare-slider:focus-within{outline:3px solid #fff;outline-offset:-5px}
+    .hood-compare-help{max-width:760px;margin:10px 0 0;font-size:13px}
+
   </style>
   <link rel="stylesheet" href="/styles/site-navigation.css">
   <script src="/scripts/home-navigation.js" defer></script>
@@ -245,14 +263,21 @@
       <p class="lead">Hand-applied white Marmorino gives this sculpted hood a subtle trowelled texture without competing with the stone backsplash. Stile di Leo applied the decorative plaster to the existing surround.</p>
       <div class="hood-comparison-grid">
         <figure>
-          <img src="/images/projects/white-marmorino-range-hood/before-600.webp" srcset="/images/projects/white-marmorino-range-hood/before-600.webp 600w, /images/projects/white-marmorino-range-hood/before-1152.webp 1152w" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1040px) 45vw, 485px" width="1152" height="1536" alt="Masked kitchen and an unfinished range hood surround before white Marmorino plaster" loading="lazy" decoding="async">
+          <img src="/images/projects/white-marmorino-range-hood/before-600.webp" srcset="/images/projects/white-marmorino-range-hood/before-600.webp 600w, /images/projects/white-marmorino-range-hood/before-1152.webp 1152w" sizes="(max-width: 640px) calc(172vw - 83px), 1152px" width="1152" height="1536" alt="Masked kitchen and an unfinished range hood surround before white Marmorino plaster" loading="lazy" decoding="async">
           <figcaption><strong>Before</strong> · Surround protected and ready for plaster.</figcaption>
         </figure>
         <figure>
-          <img src="/images/projects/white-marmorino-range-hood/after-600.webp" srcset="/images/projects/white-marmorino-range-hood/after-600.webp 600w, /images/projects/white-marmorino-range-hood/after-1152.webp 1152w" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1040px) 45vw, 485px" width="1152" height="1536" alt="Sculpted range hood with a hand-applied white Marmorino plaster finish above a stainless steel range" loading="lazy" decoding="async">
+          <img src="/images/projects/white-marmorino-range-hood/after-600.webp" srcset="/images/projects/white-marmorino-range-hood/after-600.webp 600w, /images/projects/white-marmorino-range-hood/after-1152.webp 1152w" sizes="(max-width: 640px) calc(115vw - 55px), 875px" width="1152" height="1536" alt="Sculpted range hood with a hand-applied white Marmorino plaster finish above a stainless steel range" loading="lazy" decoding="async">
           <figcaption><strong>After</strong> · White Marmorino applied, photographed before the last masking was removed.</figcaption>
         </figure>
+        <div class="hood-compare-slider">
+          <span class="hood-compare-label before" aria-hidden="true">Before</span>
+          <span class="hood-compare-label after" aria-hidden="true">After</span>
+          <span class="hood-compare-divider" aria-hidden="true"><span class="hood-compare-handle">↔</span></span>
+          <input class="hood-compare-input" type="range" min="0" max="100" value="50" aria-label="Before and after image divider" aria-describedby="hood-compare-help">
+        </div>
       </div>
+      <p class="hood-compare-help" id="hood-compare-help">Actual photos from the same kitchen, framed for comparison. The after photo was taken before the last masking was removed.</p>
       <figure class="hood-comparison-detail">
         <img src="/images/projects/white-marmorino-range-hood/detail-800.webp" width="800" height="1067" alt="Close-up of the subtle hand-trowelled white Marmorino on the curve of the hood" loading="lazy" decoding="async">
         <figcaption><strong>Finish detail</strong> · Side light reveals the soft movement of the plaster across the curve.</figcaption>
