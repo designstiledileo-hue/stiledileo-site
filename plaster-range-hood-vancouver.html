@@ -179,9 +179,13 @@
     .hood-comparison figure{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
     .hood-comparison figcaption{padding:12px 16px;color:var(--muted);font-size:13px}
     .hood-comparison figcaption strong{color:var(--text)}
-    .hood-comparison-detail{display:grid;grid-template-columns:minmax(0,300px) 1fr;align-items:center;gap:24px;margin-top:18px}
-    .hood-comparison-detail img{aspect-ratio:4/3;object-fit:cover;object-position:50% 70%}
-    @media(max-width:640px){.hood-comparison-grid,.hood-comparison-detail{grid-template-columns:1fr}.hood-comparison-detail{gap:8px}}
+    .hood-craft{margin-top:54px;scroll-margin-top:110px}
+    .hood-craft-copy{max-width:670px}
+    .hood-craft-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+    .hood-craft-grid img{aspect-ratio:4/5;object-fit:cover;object-position:50% 64%}
+    .hood-craft figcaption strong{display:block;color:var(--text);font-size:14px}
+    .hood-craft .actions{margin-top:22px}
+    @media(max-width:640px){.hood-comparison-grid,.hood-craft-grid{grid-template-columns:1fr}.hood-craft{margin-top:38px}}
     .hood-compare-slider{display:none}
     .hood-comparison[data-slider-ready] .hood-comparison-grid{position:relative;display:block;max-width:680px;aspect-ratio:3/4;border:1px solid var(--line);border-radius:18px;overflow:hidden;isolation:isolate}
     .hood-comparison[data-slider-ready] .hood-comparison-grid figure{position:absolute;inset:0;overflow:hidden;border:0;border-radius:0}
@@ -278,10 +282,23 @@
         </div>
       </div>
       <p class="hood-compare-help" id="hood-compare-help">Actual photos from the same kitchen, framed for comparison. The after photo was taken before the last masking was removed.</p>
-      <figure class="hood-comparison-detail">
-        <img src="/images/projects/white-marmorino-range-hood/detail-800.webp" width="800" height="1067" alt="Close-up of the subtle hand-trowelled white Marmorino on the curve of the hood" loading="lazy" decoding="async">
-        <figcaption><strong>Finish detail</strong> · Side light reveals the soft movement of the plaster across the curve.</figcaption>
-      </figure>
+      <div class="hood-craft" id="hand-trowelled-hood-detail" aria-labelledby="hood-craft-title">
+        <p class="eyebrow">Hand-applied Marmorino / Up Close</p>
+        <h3 id="hood-craft-title">Hand-trowelled, right to the edge</h3>
+        <p class="hood-craft-copy">From across the kitchen, the white reads quietly. Up close, side light picks up the subtle marks left by the trowel. The finish follows the curve of the hood and stops neatly at the lower lip.</p>
+        <div class="hood-craft-grid">
+          <figure>
+            <img src="/images/projects/white-marmorino-range-hood/hand-trowelled-texture-800.webp" width="800" height="1067" alt="Side-lit close-up of trowel marks and tonal variations in white Marmorino plaster" loading="lazy" decoding="async">
+            <figcaption><strong>Texture in side light</strong>Soft variations show across the curved plaster surface.</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/projects/white-marmorino-range-hood/clean-lower-edge-800.webp" width="800" height="1067" alt="The hand-applied white Marmorino finish meets the crisp lower edge of the kitchen hood" loading="lazy" decoding="async">
+            <figcaption><strong>A crisp lower edge</strong>The plaster follows the curve without softening the line of the trim.</figcaption>
+          </figure>
+        </div>
+        <p class="hood-craft-copy">Planning a plaster hood? Send a photo or drawing. We can talk through the colour, texture and finish that would suit your kitchen.</p>
+        <div class="actions"><a class="btn secondary" href="/#estimate-photo">Send your hood photo</a></div>
+      </div>
     </section>
 
     <section class="section">
