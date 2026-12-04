@@ -172,8 +172,8 @@ images/projects/west-vancouver-fireplace/stile-di-leo-west-vancouver-marmorino-f
 images/projects/west-vancouver-fireplace/stile-di-leo-west-vancouver-marmorino-fireplace-video-01.mp4
 images/projects/white-marmorino-range-hood/after-1152.webp
 images/projects/white-marmorino-range-hood/after-600.webp
-images/projects/white-marmorino-range-hood/before-1152.webp
-images/projects/white-marmorino-range-hood/before-600.webp
+images/projects/white-marmorino-range-hood/before-close-1206.webp
+images/projects/white-marmorino-range-hood/before-close-600.webp
 images/projects/white-marmorino-range-hood/detail-800.webp
 images/projects/white-rock-range-hood/stile-di-leo-white-rock-plaster-range-hood-after-hero-01.jpg
 images/sahara.jpg
